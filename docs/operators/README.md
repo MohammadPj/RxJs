@@ -1,0 +1,30 @@
+# RxJS Operators Documentation
+
+This folder contains documentation for various RxJS operators used in the project.
+
+## 📁 Files Covered
+
+- [Transformation Operators](./transformation-operators.md) - `map()`, `pluck()`, `filter()`
+- [DebounceTime Operator](./debounceTime-operator.md) - Time-based filtering
+
+## 🎯 Learning Objectives
+
+After studying these files, you should understand:
+
+1. **Data Transformation**: How to modify emitted values using operators
+2. **Data Filtering**: How to conditionally emit values
+3. **Time-based Operations**: How to handle timing in data streams
+4. **Operator Chaining**: How to combine multiple operators using `pipe()`
+5. **Error Handling**: How to handle errors in operator chains
+
+## 🔗 Related Files
+
+- `src/utils/rxjs.js` - Demonstrates multiple operators (`map`, `pluck`, `filter`)
+- `src/utils/debounceTime.ts` - Demonstrates `debounceTime()` operator
+
+## 💡 Key Concepts
+
+- **Operator Piping**: Using `pipe()` to chain operators
+- **Pure Functions**: Operators don't modify the source observable
+- **Error Propagation**: How errors flow through operator chains
+- **Memory Management**: Understanding subscription cleanup
