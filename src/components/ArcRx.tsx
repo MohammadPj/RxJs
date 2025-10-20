@@ -1,8 +1,7 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Observable } from "rxjs";
 
 const ArcRx = () => {
-  const [agents, setAgents] = useState<Observable<string>>();
   const [agentName, setAgentName] = useState<string>("");
 
   useEffect(() => {
@@ -25,8 +24,6 @@ const ArcRx = () => {
         observer.error(error);
       }
     });
-
-    setAgents(observer);
 
     observer?.subscribe((data) => {
       console.log("data", data);
