@@ -1,11 +1,13 @@
 import "./App.css";
-import "./utils/rxjs";
-import ArcRx from "./components/ArcRx";
+// import "./utils/rxjs";
+// import ArcRx from "./components/ArcRx";
+import "./utils/of"
 
 function App() {
   return (
     <div>
-      <ArcRx />
+      <h1>Hi There</h1>
+      {/*<ArcRx />*/}
     </div>
   );
 }
