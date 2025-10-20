@@ -2,6 +2,7 @@ import "./App.css";
 // import "./utils/rxjs";
 // import ArcRx from "./components/ArcRx";
 import "./utils/of"
+import "./utils/from"
 
 function App() {
   return (
