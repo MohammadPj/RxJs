@@ -5,13 +5,14 @@ import "./App.css";
 // import "./utils/from"
 // import FromEvent from "./components/FromEvent.tsx";
 // import "./utils/interval";
-import DebounceTime from "./components/debounceTime";
+// import DebounceTime from "./components/debounceTime";
+import "./utils/take";
 
 function App() {
   return (
     <div>
       <h1>Hi There</h1>
-      <DebounceTime />
+      {/* <DebounceTime /> */}
     </div>
   );
 }

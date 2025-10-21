@@ -6,6 +6,7 @@ This folder contains documentation for various RxJS operators used in the projec
 
 - [Transformation Operators](./transformation-operators.md) - `map()`, `pluck()`, `filter()`
 - [DebounceTime Operator](./debounceTime-operator.md) - Time-based filtering
+- [Take Operator](./take-operator.md) - Limiting observable emissions
 
 ## 🎯 Learning Objectives
 
@@ -21,6 +22,7 @@ After studying these files, you should understand:
 
 - `src/utils/rxjs.js` - Demonstrates multiple operators (`map`, `pluck`, `filter`)
 - `src/utils/debounceTime.ts` - Demonstrates `debounceTime()` operator
+- `src/utils/take.ts` - Demonstrates `take()` operator
 
 ## 💡 Key Concepts
 

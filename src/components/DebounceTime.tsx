@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
-import { fromEvent, debounceTime, distinctUntilChanged, map } from 'rxjs'
+import { fromEvent, debounceTime, distinctUntilChanged, map, take } from 'rxjs'
 
 export default function DebounceTime() {
   const [search, setSearch] = useState<string>("");
@@ -13,12 +13,13 @@ export default function DebounceTime() {
     const subscription = fromEvent(inputRef.current, 'input')
       .pipe(
         map((event: Event) => (event.target as HTMLInputElement).value),
-        debounceTime(500), // 500ms delay
+        debounceTime(3000), // 500ms delay
+        take(5),
         distinctUntilChanged() // Only emit when value actually changes
       )
       .subscribe((value) => {
         setDebouncedValue(value);
-        setSearchCount(prev => prev + 1);
+        setSearchCount(prev => prev + 1)
         console.log('Debounced search:', value);
       });
 
