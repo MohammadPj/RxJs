@@ -5,6 +5,7 @@ This folder contains documentation for various RxJS operators used in the projec
 ## 📁 Files Covered
 
 - [Transformation Operators](./transformation-operators.md) - `map()`, `pluck()`, `filter()`
+- [Filter Operator](./filter-operator.md) - Conditional filtering based on predicates
 - [DebounceTime Operator](./debounceTime-operator.md) - Time-based filtering
 - [Take Operator](./take-operator.md) - Limiting observable emissions
 - [TakeWhile Operator](./takeWhile-operator.md) - Conditional filtering based on predicates
@@ -23,6 +24,7 @@ After studying these files, you should understand:
 ## 🔗 Related Files
 
 - `src/utils/rxjs.js` - Demonstrates multiple operators (`map`, `pluck`, `filter`)
+- `src/utils/filter.ts` - Demonstrates `filter()` operator
 - `src/utils/debounceTime.ts` - Demonstrates `debounceTime()` operator
 - `src/utils/take.ts` - Demonstrates `take()` operator
 - `src/utils/takeWhile.ts` - Demonstrates `takeWhile()` operator
