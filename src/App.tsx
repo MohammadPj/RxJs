@@ -4,12 +4,14 @@ import "./App.css";
 // import "./utils/of"
 // import "./utils/from"
 // import FromEvent from "./components/FromEvent.tsx";
-import "./utils/interval";
+// import "./utils/interval";
+import DebounceTime from "./components/debounceTime";
 
 function App() {
   return (
     <div>
       <h1>Hi There</h1>
+      <DebounceTime />
     </div>
   );
 }
