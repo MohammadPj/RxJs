@@ -6,7 +6,8 @@ import "./App.css";
 // import FromEvent from "./components/FromEvent.tsx";
 // import "./utils/interval";
 // import DebounceTime from "./components/debounceTime";
-import "./utils/take";
+// import "./utils/take";
+import "./utils/takeWhile";
 
 function App() {
   return (
