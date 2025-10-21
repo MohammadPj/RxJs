@@ -10,13 +10,16 @@ import "./App.css";
 // import "./utils/takeWhile";
 // import "./utils/takeLast";
 // import "./utils/filter";
-import "./utils/distinct";
+// import "./utils/distinct";
+// import "./utils/publish";
+import "./utils/simple-publish-example";
+// import PublishComponent from "./components/PublishComponent";
 
 function App() {
   return (
     <div>
-      <h1>Hi There</h1>
-      {/* <DebounceTime /> */}
+      <h1>RxJS Publish Operator Examples</h1>
+      {/* <PublishComponent /> */}
     </div>
   );
 }

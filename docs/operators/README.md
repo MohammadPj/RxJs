@@ -10,6 +10,8 @@ This folder contains documentation for various RxJS operators used in the projec
 - [Take Operator](./take-operator.md) - Limiting observable emissions
 - [TakeWhile Operator](./takeWhile-operator.md) - Conditional filtering based on predicates
 - [TakeLast Operator](./takeLast-operator.md) - Getting the last N values from completed observables
+- [Distinct Operator](./distinct-operator.md) - Removing duplicate values from observables
+- [Publish Operator](./publish-operator.md) - Converting cold observables to hot observables
 
 ## 🎯 Learning Objectives
 
@@ -29,6 +31,8 @@ After studying these files, you should understand:
 - `src/utils/take.ts` - Demonstrates `take()` operator
 - `src/utils/takeWhile.ts` - Demonstrates `takeWhile()` operator
 - `src/utils/takeLast.ts` - Demonstrates `takeLast()` operator
+- `src/utils/distinct.ts` - Demonstrates `distinct()` operator
+- `src/utils/publish.ts` - Demonstrates `publish()` operator
 
 ## 💡 Key Concepts
 
