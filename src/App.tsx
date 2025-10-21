@@ -9,7 +9,8 @@ import "./App.css";
 // import "./utils/take";
 // import "./utils/takeWhile";
 // import "./utils/takeLast";
-import "./utils/filter";
+// import "./utils/filter";
+import "./utils/distinct";
 
 function App() {
   return (
