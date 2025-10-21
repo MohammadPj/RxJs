@@ -8,6 +8,7 @@ This folder contains documentation for various RxJS operators used in the projec
 - [DebounceTime Operator](./debounceTime-operator.md) - Time-based filtering
 - [Take Operator](./take-operator.md) - Limiting observable emissions
 - [TakeWhile Operator](./takeWhile-operator.md) - Conditional filtering based on predicates
+- [TakeLast Operator](./takeLast-operator.md) - Getting the last N values from completed observables
 
 ## 🎯 Learning Objectives
 
@@ -25,6 +26,7 @@ After studying these files, you should understand:
 - `src/utils/debounceTime.ts` - Demonstrates `debounceTime()` operator
 - `src/utils/take.ts` - Demonstrates `take()` operator
 - `src/utils/takeWhile.ts` - Demonstrates `takeWhile()` operator
+- `src/utils/takeLast.ts` - Demonstrates `takeLast()` operator
 
 ## 💡 Key Concepts
 

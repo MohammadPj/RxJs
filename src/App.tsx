@@ -7,7 +7,8 @@ import "./App.css";
 // import "./utils/interval";
 // import DebounceTime from "./components/debounceTime";
 // import "./utils/take";
-import "./utils/takeWhile";
+// import "./utils/takeWhile";
+import "./utils/takeLast";
 
 function App() {
   return (
