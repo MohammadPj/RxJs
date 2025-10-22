@@ -12,8 +12,9 @@ import "./App.css";
 // import "./utils/filter";
 // import "./utils/distinct";
 // import "./utils/publish";
-import "./utils/simple-publish-example";
+// import "./utils/simple-publish-example";
 // import PublishComponent from "./components/PublishComponent";
+import "./utils/buffer";
 
 function App() {
   return (
