@@ -12,6 +12,7 @@ This folder contains documentation for various RxJS operators used in the projec
 - [TakeLast Operator](./takeLast-operator.md) - Getting the last N values from completed observables
 - [Distinct Operator](./distinct-operator.md) - Removing duplicate values from observables
 - [Publish Operator](./publish-operator.md) - Converting cold observables to hot observables
+- [Subject Operator](./subject-operator.md) - Multicasting values to multiple subscribers
 
 ## 🎯 Learning Objectives
 
@@ -22,6 +23,7 @@ After studying these files, you should understand:
 3. **Time-based Operations**: How to handle timing in data streams
 4. **Operator Chaining**: How to combine multiple operators using `pipe()`
 5. **Error Handling**: How to handle errors in operator chains
+6. **Multicasting**: How to share data streams between multiple subscribers
 
 ## 🔗 Related Files
 
@@ -33,6 +35,7 @@ After studying these files, you should understand:
 - `src/utils/takeLast.ts` - Demonstrates `takeLast()` operator
 - `src/utils/distinct.ts` - Demonstrates `distinct()` operator
 - `src/utils/publish.ts` - Demonstrates `publish()` operator
+- `src/utils/subject.ts` - Demonstrates various Subject types and patterns
 
 ## 💡 Key Concepts
 
